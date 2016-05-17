@@ -5,6 +5,7 @@
 1. [ ] Open links outside the brave(for example from your gmail). Make sure bubbles are up and they show content. Make sure Brave doesn't block your screen.
 2. [ ] Open links from History.  Make sure bubbles are up and they show content. Make sure Brave doesn't block your screen.
 3. [ ] Open twitter.com and open links from it. Make sure bubbles open and consistent with the web pages content.
+4. [ ] Open some youtube link from History. Make sure it redirects from youtube and bubbles could be opened correctly after that.
 
 ## Bravery settings
 
