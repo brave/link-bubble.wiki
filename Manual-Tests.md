@@ -9,7 +9,7 @@
 
 ## Bravery settings
 
-1. [ ] Check that HTTPS Everywhere works by loading http://apple.com
+1. [ ] Check that HTTPS Everywhere works by loading http://apple.com. Note: You should turn on HTTPS-E in Settings->More.
 2. [ ] Check that ad replacement works on http://slashdot.org
 
 ## General functionality
