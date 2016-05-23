@@ -3,7 +3,8 @@
 * 20 MB space
 
 **Where can I download Brave for Android?**
-* Android Play Store
+* [Android Play Store](https://play.google.com/store/apps/details?id=com.linkbubble.playstore)
+* [Amazon AppStore](http://www.amazon.com/Brave-Software-Browser-Link-Bubble/dp/B01FT1ARB6)
 
 
 **How can I make Brave as my default browser?**
